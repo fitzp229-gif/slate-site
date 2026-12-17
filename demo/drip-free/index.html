@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Drip Free Exteriors | Homepage concept by Slate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--p:#141414;--a:#9b30d9;--ink:#141414;--bg:#f6f5f2;--line:#e4e2dc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:#22252a;background:#fff;line-height:1.55;font-size:16px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.12;color:var(--ink)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.concept{background:#fff8e1;color:#5c4a00;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #f0e2a8}
+.concept b{font-weight:600}
+header{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+header.light{background:#fff}
+header.dark{background:var(--p);color:#fff;border-bottom-color:transparent}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.logo{max-height:54px;max-width:220px;width:auto;display:block;border-radius:4px}
+.wordmark{font-family:Archivo,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em}
+header.light .wordmark{color:var(--ink)}
+nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--a);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.hero{background:var(--p);color:#fff;background-size:cover;background-position:center;padding:88px 0 96px;}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .9fr;gap:48px;align-items:center}
+.kicker{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--a);background:rgba(255,255,255,.08);padding:6px 12px;border-radius:99px;margin-bottom:20px}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero p.sub{font-size:19px;opacity:.88;max-width:560px;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.offer{display:inline-block;margin-top:26px;background:rgba(255,255,255,.1);border-left:3px solid var(--a);padding:10px 14px;font-weight:600;font-size:15px}
+.herologo{width:100%;max-width:420px;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.4);justify-self:end}
+.badges{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.badges li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:16px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}
+.badges li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--a);flex:none}
+.herocol{display:flex;flex-direction:column;gap:18px}
+section{padding:84px 0}
+.eyebrow{color:var(--a);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.015em;margin-bottom:14px}
+.lead{color:#5a5f66;max-width:620px;font-size:17px}
+.svcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.svc{border:1px solid var(--line);border-radius:12px;padding:26px;background:#fff;border-top:3px solid var(--a)}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{color:#5a5f66;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:0}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--bg)}
+.about{background:var(--bg)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about .wrap.noimg{grid-template-columns:1fr}
+.aboutimg{width:100%;border-radius:14px;max-height:440px;object-fit:cover}
+.about p{font-size:17px;color:#41464d;margin-top:6px}
+.reviews .revgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.reviews figure{background:var(--bg);border-radius:12px;padding:26px}
+.reviews blockquote{font-size:17px;font-weight:500;color:var(--ink);margin-bottom:14px}
+.reviews figcaption{color:#6b7077;font-size:14px}
+.stars{color:#f2b01e;letter-spacing:2px}
+.quote{background:var(--p);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.quote h2{color:#fff}
+.quote p{opacity:.85}
+.bigphone{display:inline-block;margin-top:22px;font-family:Archivo,sans-serif;font-weight:800;font-size:34px;color:#fff;text-decoration:none}
+form{background:#fff;color:#22252a;border-radius:14px;padding:28px;display:grid;gap:12px}
+form label{font-size:13px;font-weight:600;color:#41464d}
+form input,form select,form textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid #d6d3cc;border-radius:8px;margin-top:4px;background:#fff}
+form .note{font-size:12px;color:#8a8f96;text-align:center}
+.area{padding:40px 0;border-bottom:1px solid var(--line);color:#5a5f66;font-size:15px;text-align:center}
+footer{padding:36px 0;font-size:14px;color:#6b7077}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mcall{display:none}
+@media(max-width:860px){
+ nav{display:none}
+ .hero{padding:56px 0 64px}
+ .hero .wrap,.about .wrap,.quote .wrap{grid-template-columns:1fr;gap:32px}
+ .herologo{justify-self:start;max-width:100%}
+ .svcgrid,.reviews .revgrid,.gallery{grid-template-columns:1fr}
+ .gallery img{aspect-ratio:16/10}
+ section{padding:60px 0}
+ header .btn.sm{display:none}
+ .mcall{display:flex;position:fixed;bottom:14px;left:14px;right:14px;justify-content:center;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="concept"><b>Homepage concept</b> prepared by Slate for Drip Free Exteriors. This is a preview, not the official website.</div>
+<header class="dark"><div class="wrap">
+ <a href="#" style="text-decoration:none"><img src="https://img1.wsimg.com/isteam/ip/50bcde76-d501-4aed-a113-887c6e82904d/blob-93488fb.png" alt="Drip Free Exteriors logo" class="logo" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'wordmark',textContent:'Drip Free Exteriors'}))"></a>
+ <nav><a href="#services">Services</a><a href="#about">About</a><a href="#quote">Free estimate</a></nav>
+ <a class="btn sm" href="tel:+12483428587">Call 248-342-8587</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="kicker">Family-owned · 20+ years</span>
+  <h1>Protect your home with expert roofing and exterior work.</h1>
+  <p class="sub">Roof repairs, replacements, siding and gutters for Waterford and Oakland County, with honest pricing and no surprises.</p>
+  <div class="cta"><a class="btn" href="#quote">Get a free estimate</a><a class="btn ghost" href="tel:+12483428587">Call 248-342-8587</a></div>
+  <div class="offer">Exteriors Tune-Up packages starting at just $849</div>
+ </div>
+ <div class="herocol"><img src="https://img1.wsimg.com/isteam/ip/50bcde76-d501-4aed-a113-887c6e82904d/blob-93488fb.png" alt="" class="herologo" onerror="this.remove()"><ul class="badges"><li>Family-owned</li><li>Over 20 years</li><li>Free roof inspection</li><li>No hidden fees</li></ul></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="eyebrow">What we do</div>
+ <h2>Services</h2>
+ <p class="lead">Serving Waterford, MI and the surrounding area.</p>
+ <div class="svcgrid"><div class="svc"><h3>Roof replacement</h3><p>Full tear-offs and new roofs with top-quality materials.</p></div><div class="svc"><h3>Roof repair</h3><p>Leaks, storm damage and missing shingles, fixed fast.</p></div><div class="svc"><h3>Siding</h3><p>Repairs and replacement that refresh the whole house.</p></div><div class="svc"><h3>Gutters</h3><p>Clean, repair or replace so water goes where it should.</p></div><div class="svc"><h3>Exterior tune-ups</h3><p>A full once-over that catches problems before they get expensive.</p></div></div>
+</div></section>
+
+
+
+<section class="about" id="about"><div class="wrap">
+ <div><div class="eyebrow">About Drip Free Exteriors</div><h2>Honest work, start to finish</h2><p>Drip Free Exteriors is a family-owned company that has been protecting homes for over two decades. We explain the whole process, keep you updated every step of the way and never add hidden fees.</p></div>
+ 
+</div></section>
+
+<section class="reviews"><div class="wrap"><h2>What customers say</h2><div class="revgrid"><figure><blockquote>“The roof looks fantastic, and I&#x27;ve already received compliments from neighbors.”</blockquote><figcaption>— Michael T.</figcaption></figure><figure><blockquote>“They explained the entire process and kept me informed every step of the way.”</blockquote><figcaption>— Jennifer L.</figcaption></figure><figure><blockquote>“No hidden fees or surprises—just honest, quality work.”</blockquote><figcaption>— Brian H.</figcaption></figure></div></div></section>
+
+<section class="quote" id="quote"><div class="wrap">
+ <div>
+  <div class="eyebrow">Free estimate</div>
+  <h2>Tell us about your project.</h2>
+  <p>Send a few details and we'll get back to you, usually the same day. Prefer to talk? Call us.</p>
+  <a class="bigphone" href="tel:+12483428587">248-342-8587</a>
+ </div>
+ <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Demo only: on the live site this goes straight to your inbox';">
+  <label>Name<input required placeholder="Your name"></label>
+  <label>Phone<input required type="tel" placeholder="(248) 555-0100"></label>
+  <label>Service<select><option>Roof replacement</option><option>Roof repair</option><option>Siding</option><option>Gutters</option><option>Exterior tune-ups</option><option>Something else</option></select></label>
+  <label>Details<textarea rows="3" placeholder="What do you need help with?"></textarea></label>
+  <button class="btn" type="submit" style="justify-content:center">Request my free estimate</button>
+  <div class="note">Requests go straight to your inbox and phone.</div>
+ </form>
+</div></section>
+
+<div class="area"><div class="wrap">800 S Cass Lake Rd, Waterford, MI 48328 · Serving Waterford, Oakland County and surrounding areas</div></div>
+<footer><div class="wrap"><span>© 2026 Drip Free Exteriors · Waterford, MI</span><span>Concept by <a href="https://buildwithslateco.com">Slate</a></span></div></footer>
+<a class="btn mcall" href="tel:+12483428587">Call 248-342-8587</a>
+</body>
+</html>
