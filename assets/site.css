@@ -153,3 +153,5 @@ form .btn{width:100%}.foot .wrap{grid-template-columns:1fr}}
 .stage{height:680px}.phone{left:50%;top:44%}.ping{left:50%;translate:-50% -14px;top:20px;width:min(310px,calc(100% - 40px));z-index:3}.ping.on{translate:-50% 0}
 .stage .tabs{left:0;right:0;bottom:20px;justify-content:center;padding:0 12px}}
 @media(max-width:700px){.stage{height:732px}.phone{top:41.5%}.stage .tabs{padding:0 20px}}
+.plans{grid-template-columns:1fr 1.25fr 1fr}
+@media(max-width:800px){.plans{grid-template-columns:1fr}.pi{border-left:0;border-top:1px solid var(--rule)}.pi:first-child{border:0}}
