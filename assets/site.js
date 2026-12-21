@@ -58,7 +58,7 @@ function wire(form,msg,need,done){
       if(!r.ok)throw 0;
       form.reset();msg.textContent=done;remember();
     }catch{
-      const a=document.createElement('a'),text=[...data].filter(([k,v])=>v&&!['form-name','company-site'].includes(k)).map(([k,v])=>k+': '+v).join('\n');
+      const a=document.createElement('a'),text=[...data].filter(([k,v])=>v&&!['form-name','company-site','subject'].includes(k)).map(([k,v])=>k+': '+v).join('\n');
       a.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Website inquiry')+'&body='+encodeURIComponent(text);a.textContent='Email it to '+MAIL;
       msg.replaceChildren('That didn’t go through. ',a);
     }
