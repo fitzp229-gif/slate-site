@@ -44,12 +44,44 @@ show('lawn',true);
 addEventListener('load',()=>setTimeout(()=>['paint','barber','flower'].forEach(k=>{new Image().src=`assets/${k}.webp`;new Image().src=`assets/${k}-sm.webp`}),1200));
 
 $('yr').textContent=new Date().getFullYear();
-$('f').addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=id=>$(id).value.trim(),msg=$('formMsg');
-  const miss=['n','b','e'].find(id=>!v(id)||!$(id).checkValidity());
-  if(miss){msg.textContent=miss==='e'&&v('e')?'That email address doesn’t look right. Check it and try again.':'Add your name, business name and email so we can send your design.';$(miss).focus();return}
-  const body=`Name: ${v('n')}\nBusiness: ${v('b')}\nEmail: ${v('e')}\nWebsite: ${v('w')||'None'}\nType: ${v('k')}\n\n${v('m')}`;
-  location.href='mailto:buildwithslateco@gmail.com?subject='+encodeURIComponent('Free design request: '+v('b'))+'&body='+encodeURIComponent(body);
-  msg.textContent='Your email app should open with your request filled in. Press send there to finish. If it doesn’t open, email buildwithslateco@gmail.com.';
-});
+
+const MAIL='buildwithslateco@gmail.com';
+function wire(form,msg,need,done){
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const bad=need.map($).find(i=>!i.value.trim()||!i.checkValidity());
+    if(bad){msg.textContent=bad.type==='email'&&bad.value.trim()?'That email address doesn’t look right. Check it and try again.':'Fill in '+(need.length>1?'your name, business name and email':'your email')+' so we can write back.';bad.focus();return}
+    const btn=form.querySelector('[type=submit]'),data=new FormData(form);
+    btn.disabled=true;msg.textContent='Sending…';
+    try{
+      const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()});
+      if(!r.ok)throw 0;
+      form.reset();msg.textContent=done;remember();
+    }catch{
+      const a=document.createElement('a'),text=[...data].filter(([k,v])=>v&&!['form-name','company-site'].includes(k)).map(([k,v])=>k+': '+v).join('\n');
+      a.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Website inquiry')+'&body='+encodeURIComponent(text);a.textContent='Email it to '+MAIL;
+      msg.replaceChildren('That didn’t go through. ',a);
+    }
+    btn.disabled=false;
+  });
+}
+
+// Popup: opens once after WAIT seconds of actually looking at the page
+const WAIT=30,QUIET_DAYS=14,pop=$('pop');
+function remember(){try{localStorage.setItem('slate-pop',Date.now())}catch{}}
+function closePop(){pop.classList.remove('on');setTimeout(()=>pop.hidden=true,250);remember()}
+wire($('f'),$('formMsg'),['n','b','e'],'Got it. We’ll email your design, usually within two or three days.');
+wire($('q'),$('qMsg'),['qe'],'Got it. We’ll write back today.');
+$('popX').onclick=closePop;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)closePop()});
+let seen=0;try{seen=+localStorage.getItem('slate-pop')||0}catch{}
+if(Date.now()-seen>QUIET_DAYS*864e5){
+  let secs=0,atForm=false,started=false;
+  new IntersectionObserver(x=>atForm=x[0].isIntersecting).observe($('contact'));
+  $('f').addEventListener('input',()=>started=true);
+  const tick=setInterval(()=>{
+    if(started){clearInterval(tick);return}
+    if(!document.hidden)secs++;
+    if(secs>=WAIT&&!atForm){clearInterval(tick);pop.hidden=false;void pop.offsetWidth;pop.classList.add('on')}
+  },1000);
+}

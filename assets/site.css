@@ -157,3 +157,13 @@ form .btn{width:100%}.foot .wrap{grid-template-columns:1fr}}
 .plans{grid-template-columns:1fr 1.25fr 1fr}
 @media(max-width:800px){.plans{grid-template-columns:1fr}.pi{border-left:0;border-top:1px solid var(--rule)}.pi:first-child{border:0}}
 .extras em{flex:none}.extras li{min-width:0}
+
+.pop{position:fixed;right:24px;bottom:24px;z-index:30;width:min(430px,calc(100% - 24px));max-height:calc(100dvh - 40px);overflow:auto;background:var(--deep);color:#fff;border-radius:14px;padding:28px 26px 20px;box-shadow:0 30px 70px -18px rgba(20,25,29,.75);opacity:0;transform:translateY(40px);transition:opacity .22s,transform .38s cubic-bezier(.2,1.25,.4,1)}
+.pop[hidden]{display:none}.pop.on{opacity:1;transform:none}
+.pop h2{font-size:29px;padding-right:40px;margin-bottom:10px}.pop p{color:#D6DCDF;margin-bottom:16px;font-size:16px}
+.pop form{gap:13px}.pop input{border-color:transparent}.pop .btn{width:100%}.pop #qMsg{margin:0;color:#fff;font-weight:500}.pop #qMsg:empty{display:none}.pop #qMsg a{overflow-wrap:anywhere}
+.pop .small{font-size:14px;margin:12px 0 0}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:#ffffff1f;color:#fff;cursor:pointer}.x:hover{background:#ffffff38}
+.btn:disabled{opacity:.65;cursor:default}
+[hidden]{display:none!important}
+@media(max-width:560px){.pop{left:0;right:0;bottom:0;width:100%;border-radius:18px 18px 0 0;padding:24px 20px calc(16px + env(safe-area-inset-bottom))}.pop h2{font-size:26px}.pop form{grid-template-columns:1fr 1fr}}
