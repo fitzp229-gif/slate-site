@@ -3,397 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slate — Web design for local businesses</title>
-<meta name="claude:search" content="Website for Slate, a small web design studio in Oakland County, Michigan that designs, builds and looks after websites for local service businesses. Editorial layout in cream and slate grey with a pentagon wordmark, a price list, a short note on who runs the studio, and a request form for a free homepage concept. Agency or studio homepage.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#F2EDE1,#1A2228);--ink:light-dark(#1F2930,#EEE8DB);--soft:light-dark(#5E6870,#A9B1B7);--rule:light-dark(#CFC6B2,#34414B);--slate:#33414B;--deep:#212B33;--cream:#F2EDE1;--accent:#D9623A;--paper:light-dark(#FAF7F0,#212B33)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0}
-p{margin:0 0 1em}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.label{font-size:14px;font-weight:600;color:var(--soft)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<title>Slate | Websites for local service businesses in Michigan</title>
+<meta name="description" content="Slate builds simple, good-looking websites for local service businesses in Michigan. See your design free. Pay nothing until your site is live.">
+<link rel="canonical" href="https://buildwithslateco.com/">
+<meta property="og:title" content="Slate | You do the work. We'll do the website.">
+<meta property="og:description" content="Websites for local service businesses in Michigan. See your design free, and pay nothing until it's live.">
+<meta property="og:image" content="https://buildwithslateco.com/assets/share.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F2EDE1">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Slate, home"><svg width="28" height="28" viewBox="0 0 800 800" aria-hidden="true"><polygon points="400,110 660,299 561,604 239,604 140,299" fill="none" stroke="currentColor" stroke-width="64" stroke-linejoin="round"/><polygon points="400,262 531,357 481,511 319,511 269,357" fill="currentColor"/></svg>Slate</a>
+  <nav aria-label="Main"><a class="hide" href="#samples">Samples</a><a class="hide" href="#pricing">Pricing</a><a class="hide" href="#studio">About</a><a class="btn sm" href="#contact">Get a free design</a></nav>
+</div></header>
+<main id="main">
 
-<style>
-.head{border-bottom:1px solid var(--rule)}
-.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
-.mark{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 22px/1 Archivo,sans-serif;letter-spacing:-.01em}
-.mark svg{flex:none}
-.head nav{display:flex;gap:30px;font-size:15px;font-weight:500}
-.head nav a{text-decoration:none}.head nav a:hover{text-decoration:underline}
-@media(max-width:700px){.head nav a.hide{display:none}.head nav{gap:20px}}
-</style>
-<header class="head">
-  <div class="wrap">
-    <a class="mark" href="#top" aria-label="Slate, home">
-      <svg width="28" height="28" viewBox="0 0 800 800" aria-hidden="true"><polygon points="400,110 660,299 561,604 239,604 140,299" fill="none" stroke="currentColor" stroke-width="64" stroke-linejoin="round"/><polygon points="400,262 531,357 481,511 319,511 269,357" fill="currentColor"/></svg>
-      Slate
-    </a>
-    <nav>
-      <a class="hide" href="#services">Services</a>
-      <a class="hide" href="#pricing">Pricing</a>
-      <a class="hide" href="#studio">Studio</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<style>
-.hero{padding:88px 0 0}
-.hero h1{font-size:clamp(44px,7.4vw,104px);font-stretch:92%;max-width:13ch}
-.hero .sub{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;margin:48px 0 64px;padding-top:28px;border-top:1px solid var(--rule)}
-.hero .sub p{font-size:19px;max-width:34em;margin:0}
-.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 24px;font-size:15px;align-content:start}
-.meta dt{color:var(--soft)}.meta dd{margin:0;font-weight:500}
-.go{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:var(--slate);color:var(--cream);text-decoration:none;font-weight:600;font-size:16px;padding:15px 22px;min-height:48px}
-.go:hover{background:var(--deep)}
-.go span{transition:transform .2s}.go:hover span{transform:translateX(3px)}
-@media(max-width:800px){.hero{padding-top:56px}.hero .sub{grid-template-columns:minmax(0,1fr);gap:28px}}
-</style>
 <section class="hero" id="top">
+  <div class="copy">
+    <h1>You do the work. We'll do the website.</h1>
+    <p>Slate builds websites for local service businesses in Michigan. They look sharp on a phone and make it easy for customers to call you.</p>
+    <div class="acts"><a class="btn" href="#contact">Get a free design</a><a class="txt" href="#pricing">See prices</a></div>
+    <p class="fine">See your design first. Pay nothing until your site is live.</p>
+  </div>
+  <div class="stage">
+    <img id="photo" src="assets/lawn.webp" width="1396" height="863" alt="A landscaper trimming grass beside a row of evergreens" fetchpriority="high">
+    <div class="phone" id="phone"></div>
+    <div class="ping" id="ping" role="status"></div>
+    <div class="tabs" role="group" aria-label="Choose a type of business"><button type="button" data-t="lawn" aria-pressed="true">Lawn care</button><button type="button" data-t="paint" aria-pressed="false">Painter</button><button type="button" data-t="barber" aria-pressed="false">Barbershop</button><button type="button" data-t="flower" aria-pressed="false">Flower shop</button></div>
+  </div>
+</section>
+
+<section class="free">
   <div class="wrap">
-    <h1>Websites for the businesses that keep Oakland County running.</h1>
-    <div class="sub">
-      <div>
-        <p>Slate is a two-person studio that designs, builds and looks after websites for local service businesses — lawn and landscaping crews, salons, contractors, and the shops on Main Street. Clear, fast sites that make it easy for a customer to call you.</p>
-        <a class="go" href="#contact">Request a free homepage concept <span aria-hidden="true">→</span></a>
-      </div>
-      <dl class="meta">
-        <dt>Based in</dt><dd>Oakland County, Michigan</dd>
-        <dt>Working with</dt><dd>Local service businesses</dd>
-        <dt>Now booking</dt><dd>Spring 2027 launches</dd>
-        <dt>Email</dt><dd><a href="mailto:buildwithslateco@gmail.com">buildwithslateco@gmail.com</a></dd>
+    <h2>We're building three free websites this winter.</h2>
+    <div><p>We want more real work to show, so three local businesses get a one-page site at no charge. In return, we ask for an honest testimonial and permission to show the site. You'd only pay for your own web address, about $10 to $20 a year.</p>
+    <a class="btn light" href="#contact">Ask for a spot</a></div>
+  </div>
+</section>
+
+<section class="samples" id="samples">
+  <div class="wrap">
+    <div class="top"><h2>What yours could look like</h2><p>Pick a trade. These are sample designs for made-up businesses. Yours would use your name, your photos and your services.</p></div>
+    <div class="tabs" role="group" aria-label="Choose a type of business"><button type="button" data-t="lawn" aria-pressed="true">Lawn care</button><button type="button" data-t="paint" aria-pressed="false">Painter</button><button type="button" data-t="barber" aria-pressed="false">Barbershop</button><button type="button" data-t="flower" aria-pressed="false">Flower shop</button></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><b id="url"></b></div><div class="site" id="site"></div></div>
+  </div>
+</section>
+
+<section class="get">
+  <div class="wrap">
+    <img src="assets/flower.webp" width="1396" height="863" loading="lazy" alt="A shop owner smiling on the phone while writing down an order">
+    <div>
+      <h2>More of these calls</h2>
+      <dl>
+        <dt>Customers find what they need fast</dt><dd>Your services, your towns and your phone number are right there, without hunting around.</dd>
+        <dt>Quote requests come straight to you</dt><dd>A short form goes to your inbox, so you can answer when you're off the ladder.</dd>
+        <dt>You show up on Google properly</dt><dd>We set up your Google Business Profile so your hours, photos and reviews are in order.</dd>
+        <dt>Somebody else keeps it running</dt><dd>New price, new photo, new hours? On the Care plan, send it over and we'll change it.</dd>
       </dl>
     </div>
   </div>
 </section>
 
-<style>
-.show{background:var(--slate);padding:72px 0 0}
-.frame{background:#1C252C;padding:12px 12px 0;max-width:1040px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-.frame .bar{display:flex;align-items:center;gap:8px;padding:2px 4px 12px}
-.frame .bar i{width:10px;height:10px;border-radius:50%;background:#3B4852}
-.frame .bar b{flex:1;max-width:340px;margin-left:14px;height:24px;background:#2A353E;color:#8E9AA3;font:500 12px/24px "Work Sans",sans-serif;padding:0 12px;overflow:hidden;white-space:nowrap}
-.site{background:#F7F4EC;color:#1F2930}
-.s-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font:600 13px "Work Sans",sans-serif;border-bottom:1px solid #E2DBCB}
-.s-nav strong{font:800 17px Archivo,sans-serif;color:#2F4A2C}
-.s-nav span{display:flex;gap:20px;color:#55605A}
-.s-nav em{font-style:normal;background:#2F4A2C;color:#F7F4EC;padding:8px 14px}
-.s-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:300px}
-.s-hero .t{padding:44px 28px;display:flex;flex-direction:column;justify-content:center}
-.s-hero h3{font-size:clamp(26px,3.4vw,40px);color:#22361F;margin-bottom:14px}
-.s-hero p{font-size:14px;color:#55605A;max-width:30em}
-.s-hero .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;font:600 13px "Work Sans",sans-serif}
-.s-hero .btns span{padding:10px 16px;background:#D9623A;color:#fff}.s-hero .btns span+span{background:transparent;color:#22361F;border:1px solid #22361F}
-.s-hero .img{background:linear-gradient(180deg,#8DB27A 0%,#6E9A5E 55%,#4F7A42 100%);position:relative;overflow:hidden}
-.s-hero .img svg{position:absolute;inset:0;width:100%;height:100%}
-.s-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #E2DBCB}
-.s-row div{padding:20px 28px;font-size:13px;color:#55605A;border-right:1px solid #E2DBCB}.s-row div:last-child{border-right:0}
-.s-row b{display:block;font:700 15px Archivo,sans-serif;color:#1F2930;margin-bottom:4px}
-.cap{max-width:1040px;margin:0 auto;padding:18px 0 56px;color:#B9C1C7;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){.s-hero{grid-template-columns:minmax(0,1fr)}.s-hero .img{min-height:150px}.s-nav span{display:none}.s-row{grid-template-columns:minmax(0,1fr)}.s-row div{border-right:0;border-bottom:1px solid #E2DBCB}}
-</style>
-<section class="show" aria-label="Example of a Slate website">
+<section class="safe">
   <div class="wrap">
-    <div class="frame">
-      <div class="bar"><i></i><i></i><i></i><b>yourlawncompany.com</b></div>
-      <div class="site">
-        <div class="s-nav"><strong>Fairway Lawn Co.</strong><span>Services · Service area · Reviews</span><em>(248) 555-0142</em></div>
-        <div class="s-hero">
-          <div class="t">
-            <h3>Weekly lawn care across Birmingham and Bloomfield.</h3>
-            <p>Mowing, spring and fall cleanups, and snow removal. Family-run, fully insured, and on the same day every week.</p>
-            <div class="btns"><span>Get a free quote</span><span>Call now</span></div>
-          </div>
-          <div class="img" aria-hidden="true">
-            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-              <path d="M0 190 Q100 160 200 178 T400 165 V300 H0Z" fill="#5C8A4E"/>
-              <path d="M0 230 Q120 205 240 222 T400 212 V300 H0Z" fill="#46703A"/>
-              <g stroke="#3C6232" stroke-width="2" opacity=".45">
-                <path d="M-20 262 L420 222"/><path d="M-20 282 L420 242"/><path d="M-20 302 L420 262"/>
-              </g>
-              <rect x="250" y="96" width="96" height="70" fill="#EFE7D6"/><path d="M240 100 L298 58 L356 100Z" fill="#7A4A35"/><rect x="288" y="126" width="20" height="40" fill="#7A4A35"/><rect x="262" y="112" width="18" height="16" fill="#9FB8C9"/><rect x="316" y="112" width="18" height="16" fill="#9FB8C9"/>
-              <circle cx="120" cy="120" r="34" fill="#3F6A36"/><circle cx="96" cy="138" r="26" fill="#4A7740"/><rect x="114" y="140" width="8" height="40" fill="#5E4330"/>
-            </svg>
-          </div>
-        </div>
-        <div class="s-row">
-          <div><b>Weekly mowing</b>Same crew, same day, edged and blown clean.</div>
-          <div><b>Seasonal cleanups</b>Leaves, beds and gutters, spring and fall.</div>
-          <div><b>Snow removal</b>Driveways and walks, cleared by 7 a.m.</div>
-        </div>
-      </div>
-    </div>
-    <div class="cap"><span>Concept homepage for a lawn care company</span><span>Sample design — business name and details are placeholders</span></div>
+    <h2>We're a small studio, so we made it easy to say yes</h2>
+    <ul>
+      <li><b>See it first</b>We design your homepage before you agree to anything.</li>
+      <li><b>Pay when it's live</b>No deposit. If you don't like the design, that's the end of it.</li>
+      <li><b>You own it</b>Your web address and your content stay yours, even if you leave.</li>
+      <li><b>No long contracts</b>Care is month to month. Cancel with 30 days' notice.</li>
+    </ul>
   </div>
 </section>
 
-<style>
-.svc{padding:104px 0}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
-.split h2{font-size:clamp(32px,4vw,48px);font-stretch:95%}
-.svc dl{margin:0;border-top:1px solid var(--rule)}
-.svc .r{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:28px;padding:28px 0;border-bottom:1px solid var(--rule)}
-.svc dt{font:700 22px/1.2 Archivo,sans-serif}
-.svc dd{margin:0;color:var(--soft)}
-@media(max-width:800px){.split{grid-template-columns:minmax(0,1fr);gap:28px}.svc .r{grid-template-columns:minmax(0,1fr);gap:8px}}
-</style>
-<section class="svc" id="services">
-  <div class="wrap split">
-    <h2>What we do</h2>
-    <dl id="svcList"></dl>
-  </div>
-</section>
-
-<style>
-.price{background:var(--paper);border-block:1px solid var(--rule);padding:104px 0}
-.price .lead{color:var(--soft);max-width:30em;margin-top:18px}
-.plist{border-top:2px solid var(--ink)}
-.pi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.pi h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
-.pi .amt{font:800 clamp(30px,3.6vw,42px)/1 Archivo,sans-serif;font-stretch:90%;text-align:right;white-space:nowrap}
-.pi .amt small{font-size:16px;font-weight:600;color:var(--soft);margin-left:4px}
-.pi p{grid-column:1/-1;margin:0;color:var(--soft);max-width:44em}
-.pi.free .amt{color:light-dark(#2E7D4F,#6BBF8A)}
-.terms{margin-top:22px;font-size:15px;color:var(--soft)}
-</style>
 <section class="price" id="pricing">
-  <div class="wrap split">
-    <div>
-      <h2>Pricing</h2>
-      <p class="lead">You see a free design of your new homepage first. Pick the plan that fits, and nothing is due until your site is live.</p>
-    </div>
-    <div>
-      <div class="plist" id="priceList"></div>
-      <p class="terms"><b>Founding offer:</b> our first five clients get the Website for $495 or Growth for $149/month, locked in for as long as they stay.</p>
-      <p class="terms">Care runs month to month. Growth has a three-month minimum, then runs month to month. Either can be cancelled with 30 days' notice. Your domain and content stay yours, and Growth clients can keep their site by paying the one-time Website price.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.extras{padding:96px 0}
-.extras .lead{color:var(--soft);max-width:30em;margin-top:18px}
-.xlist{border-top:2px solid var(--ink)}
-.xi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 32px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.xi h3{font-size:19px;font-weight:700}
-.xi .amt{font:800 26px/1 Archivo,sans-serif;font-stretch:90%;white-space:nowrap;text-align:right}
-.xi .amt small{font-size:14px;font-weight:600;color:var(--soft);margin-left:4px}
-.xi p{grid-column:1/-1;margin:0;color:var(--soft);max-width:44em}
-</style>
-<section class="extras" id="extras">
-  <div class="wrap split">
-    <div>
-      <h2>Extras</h2>
-      <p class="lead">Not ready for a new site? We also take on smaller fixes and add-ons, on their own or alongside any plan.</p>
-    </div>
-    <div>
-      <div class="xlist" id="xList"></div>
-      <p class="terms">Every extra is quoted up front and paid when the work is done.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.how{padding:104px 0}
-.how ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.how li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:28px;padding:24px 0;border-bottom:1px solid var(--rule)}
-.how li b{font:700 19px/1.3 Archivo,sans-serif}
-.how li span{color:var(--soft)}
-@media(max-width:800px){.how li{grid-template-columns:minmax(0,1fr);gap:6px}}
-</style>
-<section class="how" id="process">
-  <div class="wrap split">
-    <h2>How a project runs</h2>
-    <ol id="stepList"></ol>
-  </div>
-</section>
-
-<style>
-.studio{background:var(--slate);color:var(--cream);padding:104px 0}
-.studio h2{font-size:clamp(30px,3.8vw,46px);font-stretch:95%;max-width:18ch}
-.studio .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:44px;padding-top:32px;border-top:1px solid #4B5A65}
-.studio p{color:#D3D8DB}
-.sig{font:700 18px Archivo,sans-serif;color:var(--cream);margin-top:8px}
-.sig span{display:block;font:400 15px "Work Sans",sans-serif;color:#A9B3BA;margin-top:2px}
-@media(max-width:800px){.studio .cols{grid-template-columns:minmax(0,1fr);gap:8px}}
-</style>
-<section class="studio" id="studio">
   <div class="wrap">
-    <h2>Small on purpose. You'll always be talking to the people doing the work.</h2>
-    <div class="cols">
-      <div>
-        <p>Slate is a local, two-person studio. We started it because too many good businesses around here, the ones with loyal customers and five-star reviews, had websites that didn't come close to matching the work they do.</p>
-        <p>We treat every site like it's for a neighbor, because it usually is. We show up prepared, we do what we say we'll do, and we don't hand you off once the site is live.</p>
-      </div>
-      <div>
-        <p>We take on a handful of clients at a time so each one gets real attention. You'll have a direct line to us, you'll hear back the same day, and when something needs changing, it gets changed. No tickets, no account managers, no runaround.</p>
-        <p class="sig">The Slate team<span>Oakland County, Michigan</span></p>
-      </div>
-    </div>
+    <div class="top"><h2>Prices, up front</h2><p><b>First five clients:</b> Website for $495 or Growth for $149 a month, locked in for as long as you stay.</p></div>
+    <div class="plans"><div class="pi"><h3>Homepage concept</h3><p class="amt">Free</p><p>A design of your new homepage, made for your business, before you commit to anything.</p></div><div class="pi best"><h3>Website</h3><p class="amt">$795<small> one-time</small></p><p>Paid once your site is live and you’re happy with it. Custom design, mobile-friendly pages, a quote form, and your Google Business Profile set up. The site is yours.</p></div><div class="pi"><h3>Care plan</h3><p class="amt">$79<small> /month</small></p><p>Optional for Website clients. Hosting, security and backups, up to two hours of updates a month, and a quarterly check-in.</p></div><div class="pi"><h3>Growth</h3><p class="amt">$249<small> /month</small></p><p>Everything in Website and Care, plus missed-call text-back, automatic Google review requests, and a monthly report on your calls and reviews. No setup fee.</p></div></div>
+    <p class="terms">Growth has a three-month minimum, then runs month to month. Growth clients can keep their site by paying the one-time Website price.</p>
+    <details class="extras" id="extras"><summary>Just need one thing fixed? See smaller jobs from $49</summary><ul><li><div><b>Security fix</b><span>Fix the “not secure” warning visitors see on your current site, so they don’t back out before it loads.</span></div><em>$99<small> one-time</small></em></li><li><div><b>Your own domain and branded email</b><span>Move off a free builder address and a Gmail inbox to your own .com and an address like info@yourbusiness.com. Email service billed by Google, about $7–8 a month per inbox.</span></div><em>$99<small> setup</small></em></li><li><div><b>Google Business Profile tune-up</b><span>Services, service area, hours, categories and photos cleaned up, so you show up properly on Google Maps.</span></div><em>$149<small> one-time</small></em></li><li><div><b>Quote or booking form</b><span>Added to your current site and sent straight to your inbox or phone.</span></div><em>$149<small> one-time</small></em></li><li><div><b>Project photo gallery</b><span>A before-and-after gallery of your work, organized by job type.</span></div><em>$149<small> one-time</small></em></li><li><div><b>Logo refresh</b><span>A clean, modern version of your logo that works on your site, trucks and yard signs.</span></div><em>$149<small> one-time</small></em></li><li><div><b>Extra page</b><span>A new services, service-area or gallery page added to your site.</span></div><em>$99<small> each</small></em></li><li><div><b>Review requests</b><span>Automatic texts asking happy customers for a Google review after each job. Included in Growth.</span></div><em>$49<small> /month</small></em></li></ul><p class="terms">Every extra is quoted up front and paid when the work is done.</p></details>
   </div>
 </section>
 
-<style>
-.qa{padding:104px 0}
-.qa details{border-bottom:1px solid var(--rule)}
-.qa .list{border-top:1px solid var(--rule)}
-.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;min-height:44px;font:700 19px/1.3 Archivo,sans-serif}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-4px);transition:transform .2s}
-.qa details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
-.qa details p{color:var(--soft);margin:0 0 22px;max-width:44em}
-</style>
-<section class="qa" id="faq">
-  <div class="wrap split">
-    <h2>Common questions</h2>
-    <div class="list" id="qaList"></div>
+<section class="how" id="process"><div class="wrap"><h2>How it goes</h2><ol><li><b>Concept</b><span>Send us your business name. We design your new homepage and email it to you.</span></li><li><b>Go-ahead</b><span>If you like the direction, we build out the full site. If not, that’s the end of it.</span></li><li><b>Review and launch</b><span>You review everything before it goes live. We handle the domain and launch.</span></li><li><b>Ongoing care</b><span>We keep the site running and make updates whenever your business changes.</span></li></ol></div></section>
+
+<section class="studio" id="studio">
+  <img src="assets/carpenter.webp" width="1396" height="863" loading="lazy" alt="Close-up of hands setting a screw into a wooden beam">
+  <div class="in">
+    <h2>You'll always talk to the people doing the work</h2>
+    <p>Slate is a two-person studio in Oakland County. We started it because too many good businesses around here, the ones with loyal customers and great reviews, had websites that didn't match their work. Some had no website at all.</p>
+    <p>We take on a few clients at a time and answer the same day. When something needs changing, you tell us and it gets changed.</p>
+    <p class="sig">The Slate team</p>
   </div>
 </section>
 
-<style>
-.contact{border-top:1px solid var(--rule);padding:104px 0}
-.contact h2{font-size:clamp(36px,5.4vw,72px);font-stretch:92%;max-width:14ch}
-.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;margin-top:48px}
-.contact .side p{color:var(--soft)}
-.big{display:inline-block;font:700 clamp(19px,2.2vw,26px)/1.2 Archivo,sans-serif;word-break:break-word;margin-top:6px}
-form{display:grid;gap:18px}
-.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select,textarea{font:16px "Work Sans",sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--soft);padding:10px 0;min-height:46px;width:100%;border-radius:0}
-select{appearance:none;background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 6px center/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) right 0 center/6px 6px no-repeat}
-textarea{min-height:96px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-bottom-color:var(--ink);outline:none}
-button{justify-self:start;font:600 16px "Work Sans",sans-serif;background:var(--slate);color:var(--cream);border:0;padding:15px 24px;min-height:48px;cursor:pointer}
-button:hover{background:var(--deep)}
-#formMsg{margin:0;font-size:15px;color:var(--soft)}
-@media(max-width:800px){.contact .grid{grid-template-columns:minmax(0,1fr);gap:36px}}
-@media(max-width:520px){.f2{grid-template-columns:minmax(0,1fr)}}
-</style>
+<section class="qa" id="faq"><div class="wrap"><h2>Common questions</h2><div><details><summary>Is there really nothing to pay up front?</summary><p>Correct. The concept is free and there’s no deposit. The Website fee is due when your new site launches, and Growth has no setup fee at all.</p></details><details><summary>What’s the difference between Care and Growth?</summary><p>Care keeps your site hosted, secure and up to date. Growth does that too and works to bring in more business: it texts back anyone whose call you miss, asks happy customers for Google reviews, and sends you a monthly report.</p></details><details><summary>What is missed-call text-back?</summary><p>When you can’t pick up, the caller gets a text from your business within seconds, so they don’t move on to the next company in the search results. Their reply comes straight to you.</p></details><details><summary>Is there a contract?</summary><p>No long-term contract. Care runs month to month. Growth has a three-month minimum, then runs month to month. Either can be cancelled with 30 days’ notice.</p></details><details><summary>Can I keep my current web address?</summary><p>Yes. If you already own a domain we move your new site onto it. If you don’t, we’ll help you pick and register one.</p></details><details><summary>How long does a site take?</summary><p>Most sites are ready within a couple of weeks of approving the concept.</p></details></div></div></section>
+
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Let's see what your site could look like.</h2>
-    <div class="grid">
-      <div class="side">
-        <p>Send us your business name and current website. We'll put together a concept for your new homepage and email it back, usually within two or three days. It's free, and you're under no obligation to go further.</p>
-        <p class="label">Prefer email?</p>
-        <a class="big" href="mailto:buildwithslateco@gmail.com">buildwithslateco@gmail.com</a>
-      </div>
-      <form id="f" novalidate>
-        <div class="f2">
-          <label>Your name<input id="n" autocomplete="name"></label>
-          <label>Business name<input id="b" autocomplete="organization"></label>
-        </div>
-        <div class="f2">
-          <label>Email<input id="e" type="email" autocomplete="email"></label>
-          <label>Current website<input id="w" placeholder="Optional"></label>
-        </div>
-        <label>Type of business
-          <select id="k"><option>Lawn care or landscaping</option><option>Home services</option><option>Salon or barbershop</option><option>Restaurant or café</option><option>Retail</option><option>Other</option></select>
-        </label>
-        <label>Anything else we should know<textarea id="m"></textarea></label>
-        <button type="submit">Request my concept</button>
-        <p id="formMsg" role="status"></p>
-      </form>
-    </div>
+    <div><h2>Let's see what yours could look like</h2>
+      <p>Tell us your business name and what you do. We'll design your new homepage and email it to you, usually within two or three days. It's free, with no obligation.</p>
+      <p>Rather just email? <a href="mailto:buildwithslateco@gmail.com">buildwithslateco@gmail.com</a></p></div>
+    <form id="f" novalidate>
+      <label>Your name<input id="n" autocomplete="name" required></label>
+      <label>Business name<input id="b" autocomplete="organization" required></label>
+      <label>Email<input id="e" type="email" autocomplete="email" required></label>
+      <label>Current website, if you have one<input id="w" inputmode="url"></label>
+      <label class="wide">Type of business<select id="k"><option>Lawn care or landscaping</option><option>Painting</option><option>Home services</option><option>Salon or barbershop</option><option>Restaurant or café</option><option>Retail</option><option>Other</option></select></label>
+      <label class="wide">Anything else we should know<textarea id="m"></textarea></label>
+      <button class="btn" type="submit">Request my free design</button>
+      <p id="formMsg" role="status"></p>
+    </form>
   </div>
 </section>
+</main>
 
-<style>
-.foot{background:var(--deep);color:#AEB7BD;padding:56px 0 40px;font-size:15px}
-.foot .top{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid #36434D}
-.foot .mark{color:var(--cream)}
-.foot .cols{display:flex;gap:56px;flex-wrap:wrap}
-.foot .cols div{display:grid;gap:6px;align-content:start}
-.foot .cols b{color:var(--cream);font-weight:600;margin-bottom:4px}
-.foot a{text-decoration:none}.foot a:hover{text-decoration:underline;color:var(--cream)}
-.foot .base{padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
-</style>
-<footer class="foot">
-  <div class="wrap">
-    <div class="top">
-      <a class="mark" href="#top" aria-label="Slate, back to top">
-        <svg width="28" height="28" viewBox="0 0 800 800" aria-hidden="true"><polygon points="400,110 660,299 561,604 239,604 140,299" fill="none" stroke="currentColor" stroke-width="64" stroke-linejoin="round"/><polygon points="400,262 531,357 481,511 319,511 269,357" fill="currentColor"/></svg>
-        Slate
-      </a>
-      <div class="cols">
-        <div><b>Studio</b><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#extras">Extras</a><a href="#studio">About</a></div>
-        <div><b>Contact</b><a href="mailto:buildwithslateco@gmail.com">buildwithslateco@gmail.com</a><span>Oakland County, Michigan</span></div>
-      </div>
-    </div>
-    <div class="base"><span>© <span id="yr"></span> Slate. All rights reserved.</span><span>Web design for local businesses</span></div>
-  </div>
-</footer>
-
-<script>
-{
-const svc=[
-  ['Design','A site built around your business, not a template. Your services, your service area and your reviews, laid out so a customer can find what they need in seconds.'],
-  ['Build','Fast, mobile-first pages, a quote form that goes straight to your inbox, and the setup Google needs to show you in local searches.'],
-  ['Care','We host the site, keep it secure and make your updates. New prices, photos, hours or services — send them over and we handle it.']
-];
-document.getElementById('svcList').innerHTML=svc.map(([t,d])=>`<div class="r"><dt>${t}</dt><dd>${d}</dd></div>`).join('');
-
-const prices=[
-  ['Homepage concept','Free','A design of your new homepage, made for your business, before you commit to anything.','free'],
-  ['Website','$795','Paid once your site is live and you’re happy with it. Custom design, mobile-friendly pages, a quote form, and your Google Business Profile set up. The site is yours.','','one-time'],
-  ['Care plan','$79','Optional for Website clients. Hosting, security and backups, up to two hours of updates a month, and a quarterly check-in.','','/month'],
-  ['Growth','$249','Everything in Website and Care, plus missed-call text-back, automatic Google review requests, and a monthly report on your calls and reviews. No setup fee.','free','/month']
-];
-document.getElementById('priceList').innerHTML=prices.map(([t,a,d,c,u])=>`<div class="pi ${c}"><h3>${t}</h3><div class="amt">${a}${u?`<small>${u}</small>`:''}</div><p>${d}</p></div>`).join('');
-
-const extras=[
-  ['Security fix','$99','Fix the “not secure” warning visitors see on your current site, so they don’t back out before it loads.','one-time'],
-  ['Your own domain and branded email','$99','Move off a free builder address and a Gmail inbox to your own .com and an address like info@yourbusiness.com. Email service billed by Google, about $7–8 a month per inbox.','setup'],
-  ['Google Business Profile tune-up','$149','Services, service area, hours, categories and photos cleaned up, so you show up properly on Google Maps.','one-time'],
-  ['Quote or booking form','$149','Added to your current site and sent straight to your inbox or phone.','one-time'],
-  ['Project photo gallery','$149','A before-and-after gallery of your work, organized by job type.','one-time'],
-  ['Logo refresh','$149','A clean, modern version of your logo that works on your site, trucks and yard signs.','one-time'],
-  ['Extra page','$99','A new services, service-area or gallery page added to your site.','each'],
-  ['Review requests','$49','Automatic texts asking happy customers for a Google review after each job. Included in Growth.','/month']
-];
-document.getElementById('xList').innerHTML=extras.map(([t,a,d,u])=>`<div class="xi"><h3>${t}</h3><div class="amt">${a}<small>${u}</small></div><p>${d}</p></div>`).join('');
-
-const steps=[
-  ['Concept','Send us your business name. We design your new homepage and email it to you.'],
-  ['Go-ahead','If you like the direction, we build out the full site. If not, that’s the end of it.'],
-  ['Review and launch','You review everything before it goes live. We handle the domain and launch.'],
-  ['Ongoing care','We keep the site running and make updates whenever your business changes.']
-];
-document.getElementById('stepList').innerHTML=steps.map(([t,d])=>`<li><b>${t}</b><span>${d}</span></li>`).join('');
-
-const qa=[
-  ['Is there really nothing to pay up front?','Correct. The concept is free and there’s no deposit. The Website fee is due when your new site launches, and Growth has no setup fee at all.'],
-  ['What’s the difference between Care and Growth?','Care keeps your site hosted, secure and up to date. Growth does that too and works to bring in more business: it texts back anyone whose call you miss, asks happy customers for Google reviews, and sends you a monthly report.'],
-  ['What is missed-call text-back?','When you can’t pick up, the caller gets a text from your business within seconds, so they don’t move on to the next company in the search results. Their reply comes straight to you.'],
-  ['Is there a contract?','No long-term contract. Care runs month to month. Growth has a three-month minimum, then runs month to month. Either can be cancelled with 30 days’ notice.'],
-  ['Can I keep my current web address?','Yes. If you already own a domain we move your new site onto it. If you don’t, we’ll help you pick and register one.'],
-  ['How long does a site take?','Most sites are ready within a couple of weeks of approving the concept.']
-];
-document.getElementById('qaList').innerHTML=qa.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-
-document.getElementById('yr').textContent=new Date().getFullYear();
-
-const f=document.getElementById('f'),msg=document.getElementById('formMsg');
-f.addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=id=>document.getElementById(id).value.trim();
-  if(!v('n')||!v('b')||!v('e')){msg.textContent='Please fill in your name, business name and email.';return;}
-  const body=`Name: ${v('n')}\nBusiness: ${v('b')}\nEmail: ${v('e')}\nWebsite: ${v('w')||'None'}\nType: ${v('k')}\n\n${v('m')}`;
-  location.href='mailto:buildwithslateco@gmail.com?subject='+encodeURIComponent('Concept request: '+v('b'))+'&body='+encodeURIComponent(body);
-  msg.textContent='Your email app should open with your request filled in. If it doesn’t, email us at buildwithslateco@gmail.com.';
-});
-}
-</script>
+<footer class="foot"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Slate, back to top"><svg width="28" height="28" viewBox="0 0 800 800" aria-hidden="true"><polygon points="400,110 660,299 561,604 239,604 140,299" fill="none" stroke="currentColor" stroke-width="64" stroke-linejoin="round"/><polygon points="400,262 531,357 481,511 319,511 269,357" fill="currentColor"/></svg>Slate</a>
+  <p><a href="mailto:buildwithslateco@gmail.com">buildwithslateco@gmail.com</a><br>Oakland County, Michigan</p>
+  <p class="base">© <span id="yr">2026</span> Slate. Photos are stock images from Pexels, not our clients or team. Sample businesses are made up.</p>
+</div></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
